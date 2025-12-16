@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="widht=device-width">
+	<title>Data pengunjung</title/>
+	<style>
+		.card {
+		width: 150px;
+		border: 1px solid blue;
+		border-radius: 10px;
+		box-shadow: 0 2px 5px rgba(0, 0, 0.1)
+		overflow: hidden;
+		margin: 5px;
+		text-align: center;
+	}
+	.card-img {
+		widht: 100%;
+		height: 100px;
+		object-fit: cover;
+	}
+	.card-title {
+		font-size: 10px;
+		margin: 10px 0 5px;
+	}
+	.card subtitle {
+		font-size: 10px;
+		margin: 10px 0 5px;
+		color: #555;
+	}
+	#card-btn: {
+		background-color: blue;
+		color: white;
+		border: none;
+		padding: 10px 15px;
+		border-radius: 5px;
+		cursor: pointer;
+		margin: 10px 0 15px;
+	}	
+	#card-btn:hover {
+	cursor: pointer;
+	background-color:black;
+	color:red;
+	}
+	.navbar {
+			background-color: green ;
+			display: flex ;
+			justify-content: space-between;
+			align-items: center;
+			padding: 10px 25px;
+		}
+		.logo {
+			display: flex;
+			align-items: center;
+			gap: 10px
+		}
+		.logo img {
+			width: 45px;
+		}
+		.text-logo {
+			display: flex;
+			flex-direction: column;
+			line-height: 1.1;
+		}
+		.judul {
+			font-weight: bold;
+			text-color: solid white;
+			font-size: 18px;
+		}
+		.sub-judul {
+			font-size: 14px;
+			color: gray;
+		}
+		.menu {
+			list-style: none;
+			display: flex;
+			gap: 20px;
+		}
+		.menu a {
+			color: white;
+			text-decoration: none;
+		}
+		
+		.menu li a {
+		color: #ddd;
+		text-decoration: none;
+		font-size: 16px;
+		transition: 0.3s;
+		
+		background-color: white;
+		color: #007bff;
+		padding: 10px 20px;
+		text-decoration: none;
+		font-weight: bold;
+		border-radius: 5px;
+		}
+		.menu li a:hover {
+		background-color: grey;
+		color: white;
+		}
+		.container {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		
+		justify-content: center;
+		padding-top: 20px;
+		}
+	
+	
+	</style>
+</head>
+<body>
+<nav class="navbar">
+	<div class="logo">
+		<img src="wikrama-logo.png" alt="">
+		<div class="text-logo">
+			<div class="judul">Perpustakaan</div>
+			<div class="subjudul">Wikrama</div>
+		</div>
+	</div>
+	<ul class="menu">
+		<li><a href="#">Dashboard</a></li>
+		<li><a href="#">Buku</a></li>
+		<li><a href="#">Peminjaman</a></li>
+		<li><a href="#">Pengguna</a></li>
+	</ul>
+</nav>
+	<h4 align="center">
+	Daftar Kunjungan
+	</h4>
+<div class="container">
+<div class="card">
+	<img class="card-img" src="metallica.jpg">
+	<h3 class="card-title">
+		Aditya Rizky Ramadhan
+	<h3/>
+	<p class="card-subtitle">
+		@kiiiyyyeeearc
+	</p>
+	<button id="card-btn">
+		Lihat Profil
+	</button>
+</div>
+
+<div class="card">
+	<img class="card-img" src="metallica.jpg">
+	<h3 class="card-title">
+		keki
+	<h3/>
+	<p class="card-subtitle">
+		@kekii.rz
+	</p>
+	<button id="card-btn">
+		Lihat Profil
+	</button>
+</div>
+</div>
+
+</body>
+</html>
